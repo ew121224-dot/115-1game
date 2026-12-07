@@ -44,9 +44,105 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - qs
+      - Xian
+      - "\u7591\u60D1"
+      - 
+      - 2.2
+      - 
+      - 
+      - 1.3
+      - 
+      - qs.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/nervous
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - half
+      - Xian
+      - "\u6B63\u5E38"
+      - 
+      - 2.2
+      - 
+      - 
+      - .65
+      - 
+      - half.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/normal
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - star1
+      - Alex
+      - "\u6B63\u5E38"
+      - 
+      - 2.2
+      - 
+      - 
+      - 1.7
+      - 
+      - star1.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/star
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - star1normal
+      - Alex
+      - "\u958B\u5FC3"
+      - 
+      - 2.2
+      - 
+      - 
+      - 1.1
+      - 
+      - star1normal.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/star1happy
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/xian/Scenarios/xian.xls:Character
     type: 1
-    textLength: 166
+    textLength: 321
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c7331e9cf99ce2140b803b58da7788ea, type: 3}
   - rows:
@@ -72,9 +168,54 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - bg_night
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 1.07
+      - 
+      - bg_night.jpg
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - bg_forest
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 1.74
+      - 
+      - bg_forest.jpg
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - star
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - .3
+      - 
+      - star.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/xian/Scenarios/xian.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 186
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c7331e9cf99ce2140b803b58da7788ea, type: 3}
   - rows:
@@ -115,9 +256,42 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u4E2D\u9593"
+      - Character
+      - 0
+      - 20
+      - 200
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5DE6\u908A"
+      - Character
+      - -300
+      - 20
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u53F3\u908A"
+      - Character
+      - 300
+      - 20
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/xian/Scenarios/xian.xls:Layer
     type: 1
-    textLength: 109
+    textLength: 165
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c7331e9cf99ce2140b803b58da7788ea, type: 3}
   - rows:
@@ -284,9 +458,69 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - bgm2
+      - bgm2
+      - Bgm
+      - Silent Partner.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - Alex_Hello
+      - 
+      - 
+      - Alex_Hello.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Alex_Iam
+      - 
+      - 
+      - Alex_Iam.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - Alex_think
+      - 
+      - 
+      - Alex_think.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - Xian_Who
+      - 
+      - 
+      - Xian_Who.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - Xian_Yes
+      - 
+      - 
+      - Xian_Yes.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/xian/Scenarios/xian.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 174
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c7331e9cf99ce2140b803b58da7788ea, type: 3}
   - rows:
