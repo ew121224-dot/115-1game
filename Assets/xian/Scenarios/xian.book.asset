@@ -160,7 +160,8 @@ MonoBehaviour:
       - 
       - 
       - 
-      - And I think you must the observer Xian. Are you still fine?
+      - And I think you must the <color=#7373B9> observer Xian</color>. Are you still
+        fine?
       - 
       - Alex_think
       isEmpty: 0
@@ -248,16 +249,41 @@ MonoBehaviour:
       - qs
       - 
       - "\u53F3\u908A"
-      - 
-      - 
-      - 
-      - 
-      - What's this!?
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 22
       debugIndex: 22
+      strings:
+      - Shake
+      - qs
+      - time=0.5 x=1 y=1
+      - 
+      - 
+      - 
+      - 
+      - 
+      - <b>What's this!?</b>
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 23
+      debugIndex: 23
+      strings:
+      - Character
+      - qs
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - <b>What's this!?</b>
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 24
+      debugIndex: 24
       strings:
       - Character
       - star1normal
@@ -271,8 +297,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 23
-      debugIndex: 23
+    - rowIndex: 25
+      debugIndex: 25
       strings:
       - Selection
       - '*StoryA'
@@ -286,8 +312,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 24
-      debugIndex: 24
+    - rowIndex: 26
+      debugIndex: 26
       strings:
       - Selection
       - '*StoryB'
@@ -301,15 +327,15 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 25
-      debugIndex: 25
+    - rowIndex: 27
+      debugIndex: 27
       strings:
       - '*StoryA'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 26
-      debugIndex: 26
+    - rowIndex: 28
+      debugIndex: 28
       strings:
       - 
       - star1normal
@@ -319,12 +345,12 @@ MonoBehaviour:
       - 
       - 
       - 
-      - Shall we go explore the core of the world?
+      - Shall we go explore the <color=#FFDC35> core </color> of the world?
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 27
-      debugIndex: 27
+    - rowIndex: 29
+      debugIndex: 29
       strings:
       - 
       - qs
@@ -338,23 +364,23 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 28
-      debugIndex: 28
+    - rowIndex: 30
+      debugIndex: 30
       strings:
       - Jump
       - '*StoryEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 29
-      debugIndex: 29
+    - rowIndex: 31
+      debugIndex: 31
       strings:
       - '*StoryB'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 30
-      debugIndex: 30
+    - rowIndex: 32
+      debugIndex: 32
       strings:
       - 
       - star1
@@ -368,8 +394,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 31
-      debugIndex: 31
+    - rowIndex: 33
+      debugIndex: 33
       strings:
       - 
       - half
@@ -383,38 +409,54 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 32
-      debugIndex: 32
+    - rowIndex: 34
+      debugIndex: 34
       strings:
       - Jump
       - '*StoryEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 33
-      debugIndex: 33
+    - rowIndex: 35
+      debugIndex: 35
       strings:
       - '*StoryEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 34
-      debugIndex: 34
+    - rowIndex: 36
+      debugIndex: 36
       strings:
       - BgOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 35
-      debugIndex: 35
+    - rowIndex: 37
+      debugIndex: 37
       strings:
-      - Bg
-      - bg_night
+      - FadeOut
+      - '#484891'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 36
-      debugIndex: 36
+    - rowIndex: 38
+      debugIndex: 38
+      strings:
+      - FadeIn
+      - black
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 39
+      debugIndex: 39
+      strings:
+      - Bg
+      - bg_forest
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 40
+      debugIndex: 40
       strings:
       - Character
       - star1
@@ -424,12 +466,57 @@ MonoBehaviour:
       - 
       - 
       - 
-      - Boom! Ok here we are!
+      - Boom!
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 37
+    - rowIndex: 41
       debugIndex: 41
+      strings:
+      - BgEvent
+      - CG1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 42
+      debugIndex: 42
+      strings:
+      - WaitInput
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 43
+      debugIndex: 43
+      strings:
+      - BgEventOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 44
+      debugIndex: 44
+      strings:
+      - Bg
+      - bg_forest
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 45
+      debugIndex: 45
+      strings:
+      - Character
+      - star1
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - Ok here we are!
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 46
+      debugIndex: 46
       strings:
       - EndScenario
       isEmpty: 0
@@ -437,7 +524,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/xian/Scenarios/xian.xls:Start
     type: 1
-    textLength: 1103
+    textLength: 1296
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c7331e9cf99ce2140b803b58da7788ea, type: 3}
     entityIndexTbl: 
@@ -640,9 +727,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CG1
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - cg1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/xian/Scenarios/xian.xls:Texture
     type: 1
-    textLength: 186
+    textLength: 197
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c7331e9cf99ce2140b803b58da7788ea, type: 3}
   - rows:
@@ -1201,7 +1303,8 @@ MonoBehaviour:
       - 
       - 
       - 
-      - And I think you must the observer Xian. Are you still fine?
+      - And I think you must the <color=#7373B9> observer Xian</color>. Are you still
+        fine?
       - 
       - Alex_think
       isEmpty: 0
@@ -1289,16 +1392,41 @@ MonoBehaviour:
       - qs
       - 
       - "\u53F3\u908A"
-      - 
-      - 
-      - 
-      - 
-      - What's this!?
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 22
       debugIndex: 22
+      strings:
+      - Shake
+      - qs
+      - time=0.5 x=1 y=1
+      - 
+      - 
+      - 
+      - 
+      - 
+      - <b>What's this!?</b>
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 23
+      debugIndex: 23
+      strings:
+      - Character
+      - qs
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - <b>What's this!?</b>
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 24
+      debugIndex: 24
       strings:
       - Character
       - star1normal
@@ -1312,8 +1440,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 23
-      debugIndex: 23
+    - rowIndex: 25
+      debugIndex: 25
       strings:
       - Selection
       - '*StoryA'
@@ -1327,8 +1455,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 24
-      debugIndex: 24
+    - rowIndex: 26
+      debugIndex: 26
       strings:
       - Selection
       - '*StoryB'
@@ -1342,15 +1470,15 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 25
-      debugIndex: 25
+    - rowIndex: 27
+      debugIndex: 27
       strings:
       - '*StoryA'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 26
-      debugIndex: 26
+    - rowIndex: 28
+      debugIndex: 28
       strings:
       - 
       - star1normal
@@ -1360,12 +1488,12 @@ MonoBehaviour:
       - 
       - 
       - 
-      - Shall we go explore the core of the world?
+      - Shall we go explore the <color=#FFDC35> core </color> of the world?
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 27
-      debugIndex: 27
+    - rowIndex: 29
+      debugIndex: 29
       strings:
       - 
       - qs
@@ -1379,23 +1507,23 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 28
-      debugIndex: 28
+    - rowIndex: 30
+      debugIndex: 30
       strings:
       - Jump
       - '*StoryEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 29
-      debugIndex: 29
+    - rowIndex: 31
+      debugIndex: 31
       strings:
       - '*StoryB'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 30
-      debugIndex: 30
+    - rowIndex: 32
+      debugIndex: 32
       strings:
       - 
       - star1
@@ -1409,8 +1537,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 31
-      debugIndex: 31
+    - rowIndex: 33
+      debugIndex: 33
       strings:
       - 
       - half
@@ -1424,38 +1552,54 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 32
-      debugIndex: 32
+    - rowIndex: 34
+      debugIndex: 34
       strings:
       - Jump
       - '*StoryEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 33
-      debugIndex: 33
+    - rowIndex: 35
+      debugIndex: 35
       strings:
       - '*StoryEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 34
-      debugIndex: 34
+    - rowIndex: 36
+      debugIndex: 36
       strings:
       - BgOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 35
-      debugIndex: 35
+    - rowIndex: 37
+      debugIndex: 37
       strings:
-      - Bg
-      - bg_night
+      - FadeOut
+      - '#484891'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 36
-      debugIndex: 36
+    - rowIndex: 38
+      debugIndex: 38
+      strings:
+      - FadeIn
+      - black
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 39
+      debugIndex: 39
+      strings:
+      - Bg
+      - bg_forest
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 40
+      debugIndex: 40
       strings:
       - Character
       - star1
@@ -1465,36 +1609,57 @@ MonoBehaviour:
       - 
       - 
       - 
-      - Boom! Ok here we are!
+      - Boom!
       isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 37
-      debugIndex: 37
-      strings: []
-      isEmpty: 1
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 38
-      debugIndex: 38
-      strings: []
-      isEmpty: 1
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 39
-      debugIndex: 39
-      strings: []
-      isEmpty: 1
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 40
-      debugIndex: 40
-      strings: []
-      isEmpty: 1
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 41
       debugIndex: 41
+      strings:
+      - BgEvent
+      - CG1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 42
+      debugIndex: 42
+      strings:
+      - WaitInput
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 43
+      debugIndex: 43
+      strings:
+      - BgEventOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 44
+      debugIndex: 44
+      strings:
+      - Bg
+      - bg_forest
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 45
+      debugIndex: 45
+      strings:
+      - Character
+      - star1
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - Ok here we are!
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 46
+      debugIndex: 46
       strings:
       - EndScenario
       isEmpty: 0
@@ -1502,6 +1667,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/xian/Scenarios/xian.xls:Start
     type: 1
-    textLength: 1103
+    textLength: 1296
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c7331e9cf99ce2140b803b58da7788ea, type: 3}

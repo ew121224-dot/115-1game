@@ -213,9 +213,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CG1
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - cg1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/xian/Scenarios/xian.xls:Texture
     type: 1
-    textLength: 186
+    textLength: 197
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c7331e9cf99ce2140b803b58da7788ea, type: 3}
   - rows:
